@@ -1,48 +1,210 @@
 import Container from "../layouts/Container";
+import ProfileImage from "../components/ProfileImage";
+import Button from "../components/ui/Button";
+import TechBadge from "../components/ui/TechBadge";
 import { profile } from "../data/profile";
 
 export default function Hero() {
   return (
-    <section className="min-h-[85vh] flex items-center">
+    <section
+      id="top"
+      className="
+        min-h-screen
+        flex
+        items-center
+        py-16
+        lg:py-20
+      "
+    >
       <Container>
-        <div className="max-w-4xl">
 
-          <p className="text-blue-500 font-semibold text-lg mb-4">
-            {profile.name}
-          </p>
+        {/* =====================================================
+            TOP HERO ROW
+        ===================================================== */}
 
-          <h1 className="text-6xl font-bold leading-tight mb-6">
-            {profile.title}
-          </h1>
+        <div
+          className="
+            grid
+            grid-cols-1
+            items-center
+            gap-12
+            lg:grid-cols-2
+            lg:gap-16
+          "
+        >
 
-          <p className="text-2xl text-slate-300 leading-relaxed mb-6">
-            {profile.subtitle}
-          </p>
+          {/* LEFT — GREETING + NAME */}
 
-          <p className="text-lg text-slate-400 leading-8 max-w-3xl mb-10">
-            {profile.description}
-          </p>
+          <div
+            className="
+              flex
+              flex-col
+              justify-center
+            "
+            style={{
+              transform: "translateY(-75px)",
+            }}
+          >
 
-          <div className="flex gap-4">
-
-            <a
-              href="#projects"
-              className="rounded-xl bg-blue-600 px-6 py-4 font-semibold transition hover:bg-blue-700"
+            <p
+              className="
+                text-lg
+                font-medium
+                text-[var(--primary)]
+                transition-colors
+                duration-300
+              "
             >
-              View Projects
-            </a>
+              👋 Hi, I'm
+            </p>
 
-            <a
-              href={profile.cv}
-              download
-              className="rounded-xl border border-blue-600 px-6 py-4 font-semibold transition hover:bg-blue-600"
+            <h1
+              className="
+                mt-2
+                text-5xl
+                font-bold
+                leading-none
+                text-[var(--foreground)]
+                transition-colors
+                duration-300
+                md:text-6xl
+              "
             >
-              Download CV
-            </a>
+              {profile.shortName}
+            </h1>
 
           </div>
 
+
+          {/* RIGHT — PROFILE IMAGE */}
+
+          <div
+            className="
+              flex
+              justify-center
+              lg:justify-center
+            "
+            style={{
+              transform: "translateY(-50px)",
+            }}
+          >
+            <ProfileImage />
+          </div>
+
         </div>
+
+
+        {/* =====================================================
+            JOB TITLE
+        ===================================================== */}
+
+        <div
+          className="
+            flex
+            justify-center
+          "
+          style={{
+            marginTop: "60px",
+          }}
+        >
+          <h2
+            className="
+              text-center
+              text-2xl
+              font-semibold
+              leading-tight
+              text-[var(--foreground)]
+              transition-colors
+              duration-300
+              md:text-3xl
+            "
+          >
+            {profile.title}
+          </h2>
+        </div>
+
+
+        {/* =====================================================
+            DESCRIPTION
+        ===================================================== */}
+
+        <div
+          style={{
+            marginTop: "35px",
+          }}
+        >
+          <p
+            className="
+              text-left
+              text-lg
+             
+              text-[var(--text-secondary)]
+              transition-colors
+              duration-300
+              md:text-xl
+              md:leading-9
+            "
+          >
+            {profile.description}
+          </p>
+        </div>
+
+
+        {/* =====================================================
+            BUTTONS
+        ===================================================== */}
+
+        <div
+          className="
+            flex
+            flex-col
+            items-center
+            justify-center
+            sm:flex-row
+          "
+          style={{
+            marginTop: "30px",
+            gap: "150px",
+          }}
+        >
+
+          <Button href="#projects">
+            🚀 Explore Projects
+          </Button>
+
+          <Button
+            href={profile.cv}
+            variant="secondary"
+          >
+            📄 Download CV
+          </Button>
+
+        </div>
+
+
+        {/* =====================================================
+            TECHNOLOGIES
+        ===================================================== */}
+
+        <div
+          className="
+            flex
+            flex-wrap
+            justify-center
+            gap-6
+          "
+          style={{
+            marginTop: "35px",
+          }}
+        >
+          {profile.technologies.map((tech) => (
+            <TechBadge
+              key={tech}
+              name={tech}
+            />
+          ))}
+        </div>
+
       </Container>
     </section>
   );

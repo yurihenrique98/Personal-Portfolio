@@ -1,6 +1,6 @@
 import Navbar from "../layouts/Navbar";
 import Footer from "../layouts/Footer";
-
+import WhatIBring from "../sections/WhatIBring";
 import Hero from "../sections/Hero";
 import About from "../sections/About";
 import Projects from "../sections/Projects";
@@ -13,13 +13,26 @@ export default function Home() {
     <>
       <Navbar />
 
-      <main>
-        <Hero />
-        <About />
-        <Projects />
-        <Skills />
-        <Timeline />
-        <Contact />
+      <main
+        className="
+          w-full
+          overflow-x-clip
+        "
+      >
+        <div
+          style={{
+            width: "92vw",
+            marginLeft: "4vw",
+          }}
+        >
+          <Hero />
+          <About />
+          <Projects />
+          <Skills />
+          <WhatIBring />
+          <Timeline />
+          <Contact />
+        </div>
       </main>
 
       <Footer />

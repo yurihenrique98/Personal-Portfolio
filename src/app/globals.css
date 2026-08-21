@@ -1,26 +1,144 @@
 @import "tailwindcss";
 
-:root {
+/* ===========================================
+   LIGHT THEME
+=========================================== */
+
+:root[data-theme="light"] {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #0f172a;
+
+  --card: #ffffff;
+  --card-border: #e2e8f0;
+
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  --section: #f8fafc;
+
+  --navbar: rgba(255, 255, 255, 0.88);
+  --navbar-border: rgba(226, 232, 240, 0.9);
+
+  --surface-hover: #f1f5f9;
 }
+
+
+/* ===========================================
+   DARK THEME
+=========================================== */
+
+:root[data-theme="dark"] {
+  --background: #020617;
+  --foreground: #f8fafc;
+
+  --card: #0f172a;
+  --card-border: #334155;
+
+  --primary: #3b82f6;
+  --primary-hover: #60a5fa;
+
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --section: #071225;
+
+  --navbar: rgba(2, 6, 23, 0.88);
+  --navbar-border: rgba(51, 65, 85, 0.65);
+
+  --surface-hover: #1e293b;
+}
+
+
+/* ===========================================
+   TAILWIND THEME VARIABLES
+=========================================== */
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+
+/* ===========================================
+   GLOBAL
+=========================================== */
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
+  margin: 0;
+
   background: var(--background);
   color: var(--foreground);
+
   font-family: Arial, Helvetica, sans-serif;
+
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease;
+
+  overflow-x: hidden;
+}
+
+
+/* ===========================================
+   TYPOGRAPHY
+=========================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--foreground);
+
+  transition:
+    color 0.35s ease;
+}
+
+p {
+  color: var(--text-secondary);
+
+  transition:
+    color 0.35s ease;
+}
+
+
+/* ===========================================
+   LINKS
+=========================================== */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* ===========================================
+   FORM / BUTTON INHERIT
+=========================================== */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+
+/* ===========================================
+   THEME TRANSITIONS
+=========================================== */
+
+* {
+  border-color: var(--card-border);
 }

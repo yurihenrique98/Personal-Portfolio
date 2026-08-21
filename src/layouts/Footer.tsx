@@ -11,7 +11,7 @@ export default function Footer() {
     >
       <Container>
         <p>
-          © {new Date().getFullYear()} Yuri Henrique G. de Oliveira
+          © {new Date().getFullYear()} Yuri Henrique Gomes de Oliveira
         </p>
       </Container>
     </footer>

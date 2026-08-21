@@ -1,40 +1,158 @@
+"use client";
+
 import { profile } from "../data/profile";
+import ThemeToggle from "../components/ui/ThemeToggle";
 
 export default function Navbar() {
+  const linkStyle = {
+    color: "var(--foreground)",
+  };
+
   return (
     <header
-      style={{
-        padding: "25px 0",
-        borderBottom: "1px solid #1e293b",
-      }}
+      className="
+        sticky
+        top-0
+        z-50
+        border-b
+        border-[var(--card-border)]
+        bg-[var(--background)]/95
+        backdrop-blur-lg
+        transition-all
+        duration-300
+      "
     >
+
+      {/* =====================================================
+          NAVBAR CONTENT
+          4% LEFT + 92% CONTENT + 4% RIGHT
+      ===================================================== */}
+
       <div
         style={{
-          maxWidth: "1200px",
-          margin: "auto",
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          padding: "0 20px",
+          width: "92vw",
+          marginLeft: "4vw",
         }}
+        className="
+          flex
+          items-center
+          justify-between
+          py-5
+        "
       >
-        <h2>{profile.shortName}</h2>
 
-        <nav
-          style={{
-            display: "flex",
-            gap: "30px",
-          }}
+        {/* =====================================================
+            LEFT — NAME
+        ===================================================== */}
+
+        <h2
+          className="
+            text-base
+            font-bold
+            tracking-wide
+            text-[var(--foreground)]
+            transition-colors
+            duration-300
+          "
         >
-          <a href="#about">About</a>
+          {profile.name}
+        </h2>
 
-          <a href="#projects">Projects</a>
 
-          <a href="#skills">Skills</a>
+        {/* =====================================================
+            RIGHT — NAVIGATION + THEME
+        ===================================================== */}
 
-          <a href="#contact">Contact</a>
-        </nav>
+        <div
+          className="
+            flex
+            items-center
+            gap-8
+          "
+        >
+
+          {/* =================================================
+              NAVIGATION
+          ================================================= */}
+
+          <nav
+            className="
+              hidden
+              items-center
+              gap-8
+              md:flex
+            "
+          >
+
+            <a
+              href="#about"
+              style={linkStyle}
+              className="
+                text-sm
+                font-medium
+                transition-colors
+                duration-300
+                hover:text-[var(--primary)]
+              "
+            >
+              About
+            </a>
+
+            <a
+              href="#projects"
+              style={linkStyle}
+              className="
+                text-sm
+                font-medium
+                transition-colors
+                duration-300
+                hover:text-[var(--primary)]
+              "
+            >
+              Projects
+            </a>
+
+            <a
+              href="#skills"
+              style={linkStyle}
+              className="
+                text-sm
+                font-medium
+                transition-colors
+                duration-300
+                hover:text-[var(--primary)]
+              "
+            >
+              Skills
+            </a>
+
+            <a
+              href="#contact"
+              style={linkStyle}
+              className="
+                text-sm
+                font-medium
+                transition-colors
+                duration-300
+                hover:text-[var(--primary)]
+              "
+            >
+              Contact
+            </a>
+
+          </nav>
+
+
+          {/* =================================================
+              THEME SWITCH
+          ================================================= */}
+
+          <ThemeToggle />
+
+        </div>
+
       </div>
+
     </header>
   );
 }

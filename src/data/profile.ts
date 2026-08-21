@@ -1,15 +1,12 @@
 export const profile = {
-  name: "Yuri Henrique G. de Oliveira",
+  name: "Yuri Henrique Gomes de Oliveira",
 
   shortName: "Yuri Henrique",
 
   title: "Graduate Software Developer",
 
-  subtitle:
-    "Building practical software solutions using modern technologies, clean architecture, and user-focused design.",
-
   description:
-    "Passionate about creating applications that solve real-world problems while continuously learning and improving as a software engineer.",
+  "Building practical software solutions across web, mobile, and AI - with a strong foundation in clean code, problem-solving, and adaptability.",
 
   location: "London, United Kingdom",
 
