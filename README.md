@@ -14,7 +14,7 @@ The website was designed and developed from scratch with a focus on clean struct
 
 ## Live Portfolio
 
-🌐 **Portfolio:** [Coming Soon]
+🌐 **Portfolio:** 
 
 The portfolio is deployed using Vercel and is intended to provide a central place to explore my projects, technical skills, background, and contact information.
 

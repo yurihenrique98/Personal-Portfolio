@@ -18,7 +18,7 @@ export const profile = {
 
   linkedin: "https://linkedin.com/in/yurihenrique98",
 
-  cv: "/cv/Yuri_Henrique_G_de_Oliveira_CV.pdf",
+  cv: "/cv/Yuri_Henrique_CV.pdf",
 
   photo: "/images/profile.png",
 

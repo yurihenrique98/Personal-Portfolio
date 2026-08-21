@@ -40,10 +40,9 @@ export default function Hero() {
               flex
               flex-col
               justify-center
+
+              lg:-translate-y-[80px]
             "
-            style={{
-              transform: "translateY(-75px)",
-            }}
           >
 
             <p
@@ -83,10 +82,9 @@ export default function Hero() {
               flex
               justify-center
               lg:justify-center
+
+              lg:-translate-y-[50px]
             "
-            style={{
-              transform: "translateY(-50px)",
-            }}
           >
             <ProfileImage />
           </div>
@@ -137,7 +135,6 @@ export default function Hero() {
             className="
               text-left
               text-lg
-             
               text-[var(--text-secondary)]
               transition-colors
               duration-300
@@ -160,11 +157,14 @@ export default function Hero() {
             flex-col
             items-center
             justify-center
+
+            gap-4
+
             sm:flex-row
+            sm:gap-10
           "
           style={{
             marginTop: "30px",
-            gap: "150px",
           }}
         >
 
