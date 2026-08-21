@@ -1,36 +1,187 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Yuri Henrique – Personal Portfolio
 
-## Getting Started
+![Portfolio Preview](public/images/profile.png)
 
-First, run the development server:
+## Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Personal portfolio website for **Yuri Henrique Gomes de Oliveira**, a Graduate Software Developer based in London, United Kingdom.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The portfolio showcases my software development projects, technical skills, academic experience, and approach to software engineering across web, mobile, desktop, cloud, and AI-powered applications.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The website was designed and developed from scratch with a focus on clean structure, responsive design, accessibility, reusable components, and a consistent user experience.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Live Portfolio
 
-To learn more about Next.js, take a look at the following resources:
+🌐 **Portfolio:** [Coming Soon]
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The portfolio is deployed using Vercel and is intended to provide a central place to explore my projects, technical skills, background, and contact information.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Responsive portfolio design
+- Light and dark theme
+- Interactive navigation
+- Hero section with professional profile
+- About section
+- Technical skills and technology badges
+- Software development timeline
+- Selected project showcase
+- Project technology and feature highlights
+- GitHub repository links
+- Contact section
+- Reusable React components
+- Responsive layouts for desktop and mobile
+- Smooth animations and transitions
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## Featured Projects
+
+### Garage Custom Vision AI (GCV-AI)
+
+AI-powered vehicle customisation platform combining mobile development, computer vision, image segmentation, and generative AI.
+
+**Technologies:**
+
+- Flutter / Dart
+- Python
+- FastAPI
+- Firebase
+- YOLO
+- Segment Anything Model (SAM)
+- Stable Diffusion
+- Roboflow
+
+---
+
+### PharmaTrack
+
+Community pharmacy ordering platform providing product management, authentication, stock management, shopping cart functionality, and interactive pharmacy mapping.
+
+**Technologies:**
+
+- React
+- Next.js
+- Firebase Authentication
+- Firebase Firestore
+- Firebase Storage
+- Leaflet
+
+---
+
+### EventEase
+
+Full-stack event management and booking platform with authentication, event management, REST APIs, persistent booking functionality, and interactive maps.
+
+**Technologies:**
+
+- React
+- JavaScript
+- Node.js
+- Express.js
+- SQLite
+- REST APIs
+- Leaflet
+- OpenStreetMap
+
+---
+
+### BookNook
+
+Java-based web application developed as part of my academic software engineering work.
+
+The application provides book browsing, searching, shopping basket functionality, user authentication, and administrative management.
+
+**Technologies:**
+
+- Java
+- JSP
+- Servlets
+- JDBC
+- SQLite
+- Apache Tomcat
+
+---
+
+## Technology Stack
+
+### Frontend
+
+- React
+- Next.js
+- TypeScript
+- HTML5
+- CSS3
+- Tailwind CSS
+
+### Backend & APIs
+
+- Node.js
+- Express.js
+- Python
+- FastAPI
+- REST APIs
+
+### Mobile
+
+- Flutter
+- Dart
+
+### Databases & Cloud
+
+- SQLite
+- Firebase Authentication
+- Firebase Firestore
+- Firebase Storage
+
+### AI & Computer Vision
+
+- YOLO
+- Segment Anything Model (SAM)
+- Stable Diffusion
+- Roboflow
+
+### Development Tools
+
+- Git
+- GitHub
+- Visual Studio Code
+- Postman
+- Figma
+- Leaflet
+- OpenStreetMap
+
+---
+
+## Project Structure
+
+```text
+personal-portfolio/
+│
+├── public/
+│   └── images/
+│       ├── projects/
+│       └── profile.png
+│
+├── src/
+│   ├── app/
+│   ├── components/
+│   │   └── ui/
+│   ├── data/
+│   ├── hooks/
+│   ├── layouts/
+│   ├── lib/
+│   ├── sections/
+│   └── styles/
+│
+├── .gitignore
+├── next.config.ts
+├── package.json
+├── package-lock.json
+├── postcss.config.mjs
+├── README.md
+└── tsconfig.json
