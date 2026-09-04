@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Container from "../layouts/Container";
 import StatCard from "../components/ui/StatCard";
 
@@ -28,9 +29,7 @@ export default function About() {
             About Me
           </h2>
 
-
           <div className="h-8" />
-
 
           <p
             className="
@@ -90,7 +89,6 @@ export default function About() {
               and software development.
             </p>
 
-
             <p
               className="
                 mb-8
@@ -111,7 +109,6 @@ export default function About() {
               technical knowledge from an early age.
             </p>
 
-
             <p
               className="
                 mb-8
@@ -131,7 +128,6 @@ export default function About() {
               different country and language.
             </p>
 
-
             <p
               className="
                 mb-8
@@ -150,7 +146,6 @@ export default function About() {
               as Python, Java, React, Next.js, Node.js, Flutter,
               Firebase, and SQL.
             </p>
-
 
             <p
               className="
@@ -289,6 +284,44 @@ export default function About() {
               >
                 London • 2022 – 2026
               </p>
+
+
+              {/* =================================================
+                  DEGREE CERTIFICATE BUTTON
+              ================================================= */}
+
+              <div className="mt-6 flex justify-center">
+
+                <Link
+                  href="/cv/Yuri_Henrique_Degree_Certificate.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="
+                    inline-flex
+                    min-h-[44px]
+                    items-center
+                    justify-center
+                    rounded-2xl
+                    bg-[var(--primary)]
+                    px-6
+                    py-3
+                    text-sm
+                    font-semibold
+                    tracking-wide
+                    text-white
+                    shadow-md
+                    transition-all
+                    duration-300
+                    hover:-translate-y-1
+                    hover:scale-[1.02]
+                    hover:shadow-lg
+                    active:scale-95
+                  "
+                >
+                  🎓 View Degree Certificate
+                </Link>
+
+              </div>
 
             </div>
 
